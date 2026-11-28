@@ -1,0 +1,3 @@
+C:/Users/Krish Raj/OneDrive/Desktop/3D House Architecture/build/CMakeFiles/Modern3DHouse.dir
+C:/Users/Krish Raj/OneDrive/Desktop/3D House Architecture/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Krish Raj/OneDrive/Desktop/3D House Architecture/build/CMakeFiles/ZERO_CHECK.dir

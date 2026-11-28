@@ -1,0 +1,17 @@
+
+{
+  "name": "modern-3d-house",
+  "version-string": "1.0.0",
+  "dependencies": [
+    "glfw3",
+    "glm",
+    {
+      "name": "glad",
+      "features": [
+        "gl-api-33",
+        "loader"
+      ]
+    },
+    "stb"
+  ]
+}

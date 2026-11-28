@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Krish Raj\OneDrive\Desktop\3D House Architecture\build\CMakeFiles\bc7b086ac9321817734e11a4b6cd0a46\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{D2F581E6-81F4-3D68-8805-2E3F703407EC}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
